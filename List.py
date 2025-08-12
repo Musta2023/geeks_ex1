@@ -1,0 +1,13 @@
+Basket=["Banana", "Apples", "Oranges", "Blueberries"]
+Basket.remove("Banana")
+print(Basket)
+Basket.remove("Blueberries")
+print(Basket)
+Basket.append("Kiwi")
+print(Basket)
+Basket.insert(0, "Apples")
+print(Basket)  
+Apples_count=Basket.count("Apples")
+print(Apples_count)
+Basket.clear()
+print(Basket)
